@@ -1,0 +1,155 @@
+# PANDUAN CEPAT - Fitur Berita
+
+## 🚀 Mulai Cepat dalam 5 Langkah
+
+### Langkah 1: Login Admin
+- Buka: `http://localhost/disbun/admin/berita-manage.php`
+- Username: `admin`
+- Password: `admin123`
+
+### Langkah 2: Lihat Daftar Berita
+Anda akan melihat halaman "Kelola Berita" dengan tabel berita (mungkin kosong jika baru)
+
+### Langkah 3: Tambah Berita Baru
+Klik tombol **"+ Tambah Berita Baru"** (warna hijau)
+
+### Langkah 4: Isi Form Berita
+```
+Judul Berita: Coba Tambah Berita Pertama
+Kategori: Berita
+Tanggal: 21 Apr 2026 (auto-fill)
+Gambar: Klik "Pilih Gambar" untuk upload (opsional)
+Isi Berita: Tulis isi berita Anda di sini
+            Gunakan toolbar untuk format (bold, italic, list, dll)
+```
+
+### Langkah 5: Simpan
+Klik tombol **"Tambah Berita"** (warna hijau)
+
+✅ Berita berhasil ditambahkan!
+
+---
+
+## 📝 Mengedit Berita
+
+1. Masuk ke **"Kelola Berita"**
+2. Cari berita di tabel
+3. Klik tombol **"Edit"** (warna hijau)
+4. Ubah data yang diperlukan
+5. Klik **"Perbarui Berita"**
+
+---
+
+## 🗑️ Menghapus Berita
+
+1. Masuk ke **"Kelola Berita"**
+2. Klik tombol **"Hapus"** (warna merah)
+3. Konfirmasi penghapusan
+4. Berita terhapus
+
+---
+
+## 📸 Upload Gambar
+
+### Cara Upload
+1. Di form Tambah/Edit Berita, klik **"Pilih Gambar"**
+2. Pilih file dari komputer Anda
+3. Lihat preview gambar sebelum submit
+4. Klik **"Tambah Berita"** atau **"Perbarui Berita"**
+
+### Format Gambar yang Didukung
+- ✅ JPG / JPEG
+- ✅ PNG
+- ✅ GIF
+- ✅ WebP
+
+### Ukuran Maksimal
+- **5 MB** per gambar
+
+### Tips
+- Kompres gambar sebelum upload
+- Gunakan WebP untuk kualitas terbaik
+- Nama file otomatis di-generate untuk keamanan
+
+---
+
+## ✍️ Editor Berita
+
+Form isi berita menggunakan **Summernote Rich Text Editor** dengan fitur:
+
+- 📝 **Format Teks**: Bold, Underline, Clear
+- 🎨 **Warna**: Ganti warna teks
+- 📋 **List**: Bullet point dan numbered list
+- 📊 **Tabel**: Insert tabel
+- 🔗 **Link**: Tambah hyperlink
+- 🖼️ **Gambar**: Insert gambar dalam berita
+- 🖥️ **Fullscreen**: Edit dalam mode fullscreen
+- 💻 **Code View**: Lihat HTML code
+
+---
+
+## 🎯 Contoh Penggunaan
+
+### Contoh 1: Berita Panen Sawit
+
+**Judul**: Panen Raya Sawit Bulan April Capai 500 Ton
+
+**Kategori**: Berita
+
+**Tanggal**: 21 Apr 2026
+
+**Isi**:
+```
+Panen raya sawit tahun ini menunjukkan peningkatan signifikan. 
+
+Target produksi:
+• Blok A: 150 ton
+• Blok B: 180 ton
+• Blok C: 170 ton
+
+Total: 500 ton
+
+Apresiasi kami kepada seluruh tim pertanian yang telah bekerja keras.
+```
+
+**Gambar**: Upload foto panen
+
+---
+
+## 🔒 Keamanan
+
+- Semua gambar disimpan di folder `/assets/berita/`
+- Nama file otomatis di-generate
+- Hanya tipe file gambar yang diterima
+- Validasi ukuran file
+- MIME type check
+
+---
+
+## ⚠️ Troubleshooting
+
+### Masalah: "Gagal upload gambar"
+**Solusi**:
+- Cek format gambar (JPG, PNG, GIF, WebP)
+- Cek ukuran gambar < 5 MB
+- Coba upload ulang
+
+### Masalah: "Judul berita tidak boleh kosong"
+**Solusi**:
+- Pastikan semua field wajib sudah diisi (judul, kategori, isi)
+- Coba lagi
+
+### Masalah: Berita tidak muncul di halaman depan
+**Solusi**:
+- Berita mungkin belum di-load di halaman publik
+- Cek di halaman berita: `http://localhost/disbun/berita.php`
+
+---
+
+## 📞 Bantuan
+
+Jika ada masalah atau pertanyaan, hubungi administrator.
+
+Untuk dokumentasi lengkap, lihat: **FITUR_BERITA.md**
+
+Happy blogging! 🎉

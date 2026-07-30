@@ -1,0 +1,101 @@
+# 🚀 QUICK START GUIDE - Disbunda Sulut
+
+## ⚡ Start Cepat (5 Menit)
+
+### 1. Buka XAMPP
+```
+C:\xampp\xampp-control.exe
+```
+- Klik **Start** untuk Apache
+- Tunggu sampai menyala (hijau)
+
+### 2. Akses Website
+```
+http://localhost/disbun
+```
+
+### 3. Login Admin
+- URL: `http://localhost/disbun/login.php`
+- Username: `admin`
+- Password: `admin123`
+
+---
+
+## 📝 Tambah Berita (30 detik)
+
+1. Klik **Kelola Berita**
+2. Klik **+ Tambah Berita**
+3. Isi form:
+   - Judul: `Nama berita`
+   - Kategori: Pilih salah satu
+   - Gambar: Upload JPG/PNG (opsional)
+   - Isi: Ketik konten berita
+4. Klik **Tambah Berita**
+5. ✅ Berita muncul di `http://localhost/disbun/berita.php`
+
+---
+
+## 📥 Export Data
+
+### CSV (untuk Excel)
+1. Klik **Export Data**
+2. Klik **Download CSV**
+3. Buka di Excel
+
+### Backup Lengkap (ZIP)
+1. Klik **Export Data**
+2. Klik **Download Backup**
+3. Simpan file ZIP
+
+---
+
+## 📤 Import/Restore Backup
+
+1. Klik **Import Data**
+2. Upload file ZIP backup
+3. Klik **Restore Backup**
+4. ✅ Data dikembalikan
+
+---
+
+## 🗂️ File Utama
+
+| File | Fungsi |
+|------|--------|
+| `berita.php` | Daftar berita publik |
+| `berita-detail.php` | Detail berita |
+| `admin/berita-manage.php` | Kelola berita |
+| `admin/export.php` | Export data |
+| `admin/import.php` | Import backup |
+| `data/berita.json` | Database berita |
+| `assets/berita/` | Gambar berita |
+
+---
+
+## 🔐 Keamanan
+
+Ubah password admin di `includes/config.php`:
+```php
+define('ADMIN_PASS', password_hash('password_baru', PASSWORD_DEFAULT));
+```
+
+---
+
+## ❌ Troubleshooting Cepat
+
+| Masalah | Solusi |
+|--------|--------|
+| Halaman blank | Restart Apache |
+| Login gagal | Clear cache browser |
+| Gambar tidak muncul | Refresh Ctrl+F5 |
+| Berita tidak muncul | Pastikan data/berita.json ada |
+
+---
+
+## 📞 Bantuan
+
+Lihat `README.md` untuk dokumentasi lengkap.
+
+---
+
+**Happy Managing! 🎉**

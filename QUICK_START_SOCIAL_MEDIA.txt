@@ -1,0 +1,96 @@
+# 📱 TOMBOL MEDIA SOSIAL - QUICK START
+
+## ✅ Sudah Selesai!
+
+Tombol media sosial sekarang:
+- ✅ Bisa diklik langsung buka media sosial
+- ✅ Pakai icon emoji (📷 👍 ▶️)
+- ✅ Ada hover effect (berubah warna)
+- ✅ Buka di tab baru
+
+---
+
+## 🔗 Konfigurasi Cepat
+
+File: `includes/config.php` (bagian akhir)
+
+### Contoh Setup untuk Dinas Perkebunan Sulut:
+
+```php
+define('SOCIAL_MEDIA', [
+    'instagram' => [
+        'url' => 'https://instagram.com/dinasperkebunan_sulut',
+        'icon' => '📷',
+        'name' => 'Instagram'
+    ],
+    'facebook' => [
+        'url' => 'https://facebook.com/DinasPerkebunanSulut',
+        'icon' => '👍',
+        'name' => 'Facebook'
+    ],
+    'youtube' => [
+        'url' => 'https://youtube.com/@dinasperkebunan_sulut',
+        'icon' => '▶️',
+        'name' => 'YouTube'
+    ]
+]);
+```
+
+---
+
+## 🎨 Pilihan Icon Lain:
+
+### Instagram:
+- 📷 (current)
+- 📸
+- 🖼️
+- 🎞️
+
+### Facebook:
+- 👍 (current)
+- f
+- 💬
+- 👥
+
+### YouTube:
+- ▶️ (current)
+- 🎥
+- 📹
+- 🎬
+
+---
+
+## 📝 Langkah-Langkah:
+
+1. Buka file: `includes/config.php`
+2. Scroll ke bawah cari section `SOCIAL_MEDIA`
+3. Ubah URL sesuai akun Anda:
+   ```
+   'url' => 'https://instagram.com/USERNAME'
+   'url' => 'https://facebook.com/PAGENAME'
+   'url' => 'https://youtube.com/@CHANNELNAME'
+   ```
+4. Save file
+5. Refresh website
+
+---
+
+## 🧪 Testing:
+
+Halaman: `http://localhost/disbun/index.php`
+atau: `http://localhost/disbun/berita.php`
+
+Tombol media sosial ada di kanan atas (header)
+
+---
+
+## ✨ Fitur:
+
+- Hover → berubah hijau & membesar
+- Click → buka di tab baru
+- Tidak ada security warning
+- Responsive di mobile
+
+---
+
+Dokumentasi lengkap: **SOCIAL_MEDIA_SETUP.md**

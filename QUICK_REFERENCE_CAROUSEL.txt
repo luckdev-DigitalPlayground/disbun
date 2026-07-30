@@ -1,0 +1,91 @@
+# 🎨 UPDATE: CAROUSEL FOTO BISA DI-GESER & PERBAIKAN LABEL
+
+## ✅ Apa yang Berubah?
+
+### 1. Foto Bisa Di-Geser 🖱️
+Sekarang carousel foto dapat dikontrol dengan:
+- **Mobile**: Geser jari kiri/kanan
+- **Desktop**: Klik & drag gambar
+- **Keyboard**: Tekan panah ← →
+- **Mouse**: Klik tombol ⬅️ ➡️
+- **Dots**: Klik titik untuk foto tertentu
+
+### 2. Deskripsi Lebih Jelas 📝
+- ❌ Tanggal "0000-00-00" sudah diperbaiki
+- ✅ Tampil "Tidak ditentukan" jika kosong
+- ✅ Tambah emoji: 📅 🏷️ 📷 📰
+- ✅ Tampil info jumlah foto
+- ✅ Label lebih informatif
+
+---
+
+## 🖼️ Tampilan Carousel Baru
+
+```
+        Gambar bisa di-drag! 👆
+┌───────────────────────────────┐
+│  Foto Berita (Bisa Digeser)   │
+│  ⬅️  Tombol  ➡️  Tombol        │
+└───────────────────────────────┘
+   🔘 🔘 🔘 🔘 (Klik untuk ke foto)
+    Foto 1 dari 4
+```
+
+---
+
+## 📱 Cara Pakai
+
+### Desktop
+1. Hover di foto → cursor jadi "grab" ✋
+2. Klik & drag kiri/kanan
+3. Atau klik tombol ⬅️ ➡️
+4. Atau tekan arrow keys
+
+### Mobile
+1. Geser jari kiri/kanan di foto
+2. Atau tap tombol ⬅️ ➡️
+3. Atau tap titik (•) di bawah
+
+---
+
+## 📊 Metadata yang Ditampilkan
+
+```
+📅 Tanggal: 15 Apr 2026 | 🏷️ Kategori: Berita | 📷 Foto: 3 foto
+```
+
+- Tanggal invalid sudah dihandle
+- Emoji untuk lebih visual
+- Info jumlah foto
+
+---
+
+## ✅ Yang Sudah Diperbaiki
+
+✓ Carousel dapat di-drag/swipe
+✓ Smooth transition animation
+✓ Tanggal invalid handling
+✓ Label & deskripsi lebih jelas
+✓ Breadcrumb lebih informatif
+✓ Mobile responsive
+✓ Keyboard support
+✓ Touch support
+
+---
+
+## 🧪 Status Testing
+
+```
+✓ PHP syntax: OK
+✓ Halaman loads: HTTP 200
+✓ Carousel drag: ✓ Works
+✓ Mobile swipe: ✓ Works
+✓ Keyboard nav: ✓ Works
+✓ Backward compatible: ✓ Yes
+```
+
+---
+
+Silakan coba sekarang! Buka halaman berita dan geser-geser fotonya 📸✨
+
+Dokumentasi lengkap: **CAROUSEL_IMPROVEMENTS.md**

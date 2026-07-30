@@ -1,0 +1,165 @@
+# 📂 STRUKTUR FOLDER WEBSITE DISBUN
+
+## Hierarki Folder Lengkap
+
+```
+C:\xampp\htdocs\disbun\
+├── 📄 Dokumen Panduan
+│   ├── README.md                    ← Dokumentasi lengkap
+│   ├── QUICK_START.txt              ← Panduan cepat 5 menit
+│   ├── SETUP_MYSQL.md               ← Setup MySQL database
+│   └── STRUKTUR_FOLDER.txt          ← File ini
+│
+├── 🌐 File Halaman Utama
+│   ├── index.php                    ← Halaman beranda
+│   ├── login.php                    ← Login admin
+│   ├── berita.php                   ← Daftar berita publik
+│   ├── berita-detail.php            ← Detail berita
+│   ├── profil.php                   ← Profil dinas
+│   ├── galeri.php                   ← Galeri foto
+│   ├── kontak.php                   ← Kontak
+│   ├── style.css                    ← CSS utama
+│   └── script.js                    ← JavaScript
+│
+├── 👨‍💼 /admin/                        ← Panel Admin
+│   ├── dashboard.php                ← Dashboard admin
+│   ├── logout.php                   ← Logout
+│   ├── berita-manage.php            ← Kelola berita (list)
+│   ├── berita-form.php              ← Form tambah/edit berita
+│   ├── delete-news.php              ← Hapus berita
+│   ├── galeri-manage.php            ← Kelola galeri
+│   ├── news-handler.php             ← Helper fungsi berita (backup)
+│   ├── export.php                   ← Export data CSV/JSON/ZIP
+│   ├── import.php                   ← Import/restore backup
+│   └── migrate-json-to-mysql.php    ← Tools migrasi JSON→MySQL
+│
+├── 📚 /includes/                    ← File Include
+│   ├── config.php                   ← Konfigurasi utama
+│   ├── database.php                 ← Class Database JSON
+│   ├── database-mysql.php           ← Class Database MySQL
+│   ├── db-config.php                ← Konfigurasi MySQL
+│   ├── header.php                   ← Template header
+│   ├── footer.php                   ← Template footer
+│   ├── logo.php                     ← Handler logo
+│   └── get-logo.php                 ← Get logo endpoint
+│
+├── 🖼️ /assets/                      ← File Media
+│   ├── logo.png                     ← Logo website
+│   ├── logo.svg                     ← Logo SVG
+│   ├── berita/                      ← Gambar berita
+│   │   ├── berita_1_*.jpg           ← Upload images
+│   │   ├── berita_2_*.jpg
+│   │   └── ...
+│   └── Screenshot 2026-04-16 183414.png
+│
+├── 📊 /data/                        ← Database JSON
+│   └── berita.json                  ← File database berita (JSON)
+│
+├── 💾 /backups/                     ← Backup Files (auto-created)
+│   ├── backup_2026-04-16_*.zip
+│   └── ...
+│
+└── 🛠️ /setup/                       ← Setup Files
+    └── create-database.sql          ← SQL untuk MySQL setup
+```
+
+---
+
+## 📝 Penjelasan Folder Penting
+
+### `/admin/`
+Folder ini berisi semua halaman admin (panel manajemen).
+Perlu login untuk mengakses.
+
+### `/includes/`
+Berisi file PHP yang diinclude ke halaman lain.
+- `config.php`: Setup awal, session, fungsi umum
+- `database.php`: Fungsi database JSON
+- `database-mysql.php`: Fungsi database MySQL (jika pakai MySQL)
+- `header.php` & `footer.php`: Template layout
+
+### `/assets/`
+Menyimpan file media:
+- Logo website
+- Gambar berita (folder `/berita/`)
+- File lainnya
+
+### `/data/`
+Database JSON file:
+- `berita.json`: Semua data berita (kalau pakai JSON, bukan MySQL)
+
+### `/setup/`
+File setup database:
+- `create-database.sql`: Perintah SQL untuk membuat database MySQL
+
+### `/backups/`
+Auto-generate saat export backup:
+- File `.zip` backup otomatis dibuat di sini
+
+---
+
+## 🔑 File Penting
+
+### Wajib Ada
+- ✅ `includes/config.php` - Wajib untuk session
+- ✅ `includes/database.php` - Wajib untuk JSON database
+- ✅ `data/berita.json` - Wajib untuk menyimpan data
+
+### Opsional (untuk MySQL)
+- ⭕ `includes/db-config.php` - Hanya jika pakai MySQL
+- ⭕ `includes/database-mysql.php` - Hanya jika pakai MySQL
+- ⭕ `admin/migrate-json-to-mysql.php` - Hanya jika migrasi
+
+---
+
+## 📋 Checklist Folder
+
+Sebelum jalankan website, pastikan folder ini ada:
+
+- [ ] `/admin/` - Folder admin panel
+- [ ] `/includes/` - Folder include files
+- [ ] `/assets/` - Folder media
+- [ ] `/data/` - Folder database
+- [ ] `/setup/` - Folder setup (opsional)
+- [ ] `/assets/berita/` - Sub-folder untuk gambar berita
+
+---
+
+## 🚀 Membuat Folder Baru
+
+Jika ada folder yang kurang:
+
+```bash
+# Folder admin
+mkdir C:\xampp\htdocs\disbun\admin
+
+# Folder includes
+mkdir C:\xampp\htdocs\disbun\includes
+
+# Folder assets dan sub-folder
+mkdir C:\xampp\htdocs\disbun\assets
+mkdir C:\xampp\htdocs\disbun\assets\berita
+
+# Folder data
+mkdir C:\xampp\htdocs\disbun\data
+
+# Folder setup
+mkdir C:\xampp\htdocs\disbun\setup
+```
+
+---
+
+## 💾 Permission Folder (Linux/Unix)
+
+Jika di server Linux, set permission:
+
+```bash
+chmod 755 /disbun/data/
+chmod 755 /disbun/assets/berita/
+chmod 755 /disbun/admin/
+chmod 755 /disbun/backups/
+```
+
+---
+
+**Terakhir update: 16 April 2026**

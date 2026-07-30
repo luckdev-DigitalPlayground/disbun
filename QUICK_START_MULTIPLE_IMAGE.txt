@@ -1,0 +1,86 @@
+# 🖼️ FITUR BARU: MULTIPLE FOTO PER BERITA
+
+## ✅ Sudah Siap!
+
+Sekarang bisa upload **hingga 10 foto per berita** 📸
+
+---
+
+## 📸 Cara Pakai
+
+### Tambah Berita dengan Multiple Foto:
+
+1. Login admin: `http://localhost/disbun/admin/berita-manage.php`
+   - Username: `admin`
+   - Password: `admin123`
+
+2. Klik **"+ Tambah Berita Baru"**
+
+3. Isi form:
+   - **Judul** → masukkan judul
+   - **Kategori** → pilih kategori
+   - **Tanggal** → masukkan tanggal
+   - **Foto Utama** → upload 1 foto utama (opsional)
+   - **Foto Tambahan** → pilih hingga 10 foto sekaligus (opsional)
+   - **Isi Berita** → tulis konten
+   - Klik **"Tambah Berita"**
+
+4. Lihat di halaman publik: `http://localhost/disbun/berita-detail.php?id=1`
+   - Jika punya >1 foto → tampil carousel
+   - Gunakan ⬅️ ➡️ untuk navigasi
+   - Atau klik titik (•) di bawah untuk ke foto tertentu
+   - Bisa juga gunakan tombol arrow keyboard
+
+---
+
+## 🎯 Fitur Carousel
+
+| Kontrol | Fungsi |
+|---------|--------|
+| ⬅️ Panah kiri | Foto sebelumnya |
+| ➡️ Panah kanan | Foto berikutnya |
+| 🔘 Titik | Ke foto nomor berapa |
+| ⌨️ Arrow keys | Keyboard navigation |
+
+---
+
+## 📋 Spek Technical
+
+| Aspek | Detail |
+|-------|--------|
+| Format | JPG, PNG, GIF, WebP |
+| Max size | 5MB per foto |
+| Max jumlah | 10 foto per berita |
+| Folder | `/assets/berita/` |
+| Backward compatible | ✅ Ya |
+
+---
+
+## 📁 File yang Diubah
+
+✅ `includes/database.php` - Support images array
+✅ `admin/news-handler.php` - Handle multiple upload
+✅ `admin/berita-form.php` - Multiple file input
+✅ `berita-detail.php` - Carousel display + JS
+
+---
+
+## 🧪 Status
+
+- ✅ PHP syntax checked (No errors)
+- ✅ Pages tested (HTTP 200 OK)
+- ✅ Backward compatible
+- ✅ Ready to use!
+
+---
+
+## 🚀 Coba Sekarang!
+
+1. Buka admin panel
+2. Tambah berita baru dengan beberapa foto
+3. Lihat carousel di halaman publik
+4. Enjoy! 📸✨
+
+---
+
+Dokumentasi lengkap: **FITUR_MULTIPLE_IMAGE.md**
