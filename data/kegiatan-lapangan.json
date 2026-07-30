@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "tanggal": "2026-06-15",
+    "judul": "Monitoring tanaman kakao di wilayah A",
+    "kategori": "Monitoring",
+    "lokasi": "Kecamatan A",
+    "petugas": "Budi Santoso",
+    "status": "sedang berjalan",
+    "deskripsi": "Pemeriksaan kondisi tanaman dan status penyiraman."
+  },
+  {
+    "id": 2,
+    "tanggal": "2026-06-12",
+    "judul": "Koordinasi program budidaya jagung",
+    "kategori": "Koordinasi",
+    "lokasi": "Kabupaten B",
+    "petugas": "Rina Dewi",
+    "status": "selesai",
+    "deskripsi": "Rapat evaluasi teknis bersama kelompok tani."
+  },
+  {
+    "id": 3,
+    "tanggal": "2026-06-10",
+    "judul": "Pelatihan pasca panen",
+    "kategori": "Pelatihan",
+    "lokasi": "Balai Penyuluhan",
+    "petugas": "Andi Pratama",
+    "status": "terjadwal",
+    "deskripsi": "Pelatihan pengolahan hasil panen untuk petani mitra."
+  }
+]

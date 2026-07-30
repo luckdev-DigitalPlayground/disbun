@@ -1,0 +1,46 @@
+{
+  "agenda": [
+    {
+      "date": "22 Juni 2026",
+      "day": "Selasa",
+      "time": "09.00 - 12.00 WITA",
+      "title": "Sosialisasi Budidaya Kakao Berkelanjutan",
+      "category": "Sosialisasi",
+      "location": "Aula Dinas Perkebunan Sulut",
+      "summary": "Diskusi bersama kelompok tani dan pengurus koperasi terkait teknik budidaya yang lebih efisien."
+    },
+    {
+      "date": "29 Juni 2026",
+      "day": "Selasa",
+      "time": "13.30 - 16.00 WITA",
+      "title": "Pelatihan Pengolahan Hasil Perkebunan",
+      "category": "Pelatihan",
+      "location": "Balai Latihan Pertanian",
+      "summary": "Pelatihan pengolahan hasil panen untuk meningkatkan nilai tambah komoditas unggulan."
+    }
+  ],
+  "downloads": [
+    {
+      "title": "Panduan Layanan Publik",
+      "type": "PDF / Dokumen",
+      "size": "1.4 MB",
+      "file": "panduan-pelayanan.txt"
+    },
+    {
+      "title": "Standar Operasional Prosedur",
+      "type": "Dokumen",
+      "size": "820 KB",
+      "file": "sop-dinas.txt"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Bagaimana cara mengakses informasi terbaru tentang program dinas?",
+      "answer": "Anda dapat melihat informasi terbaru melalui halaman Berita atau mengikuti agenda kegiatan yang kami tampilkan di website ini."
+    },
+    {
+      "question": "Apakah dokumen yang tersedia bisa diunduh secara gratis?",
+      "answer": "Ya, semua dokumen yang tersedia di halaman Unduhan dapat diakses dan diunduh secara gratis untuk kebutuhan informasi dan layanan publik."
+    }
+  ]
+}

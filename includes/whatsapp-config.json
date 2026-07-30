@@ -1,0 +1,7 @@
+{
+    "enabled": true,
+    "provider": "fonnte",
+    "api_url": "https://api.fonnte.com/send",
+    "token": "ZUxz1mGsEBH9bHSCmSmz",
+    "default_target": "081244440004"
+}

@@ -1,0 +1,36 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.cache
+php_errors.log
+/tmp/
+tmp/
+cache/
+
+# Local environment
+.env
+.env.*
+*.local
+
+# Local database artifacts
+*.sqlite
+*.sqlite3
+
+# Uploads and generated content
+uploads/*
+!uploads/.gitkeep
+scratch/*
+!scratch/.gitkeep
+
+# Composer / vendor if used later
+vendor/

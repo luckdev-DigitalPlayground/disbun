@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "date": "15 Apr 2026",
+        "category": "Berita",
+        "title": "Pendampingan teknis budidaya kelapa berkelanjutan",
+        "content": "Konten berita 1"
+    },
+    {
+        "id": 2,
+        "date": "11 Apr 2026",
+        "category": "Berita",
+        "title": "Pelatihan pascapanen cengkeh untuk kelompok tani",
+        "content": "Konten berita 2"
+    },
+    {
+        "id": 3,
+        "date": "08 Apr 2026",
+        "category": "Informasi",
+        "title": "Rapat koordinasi data komoditas perkebunan provinsi",
+        "content": "Konten berita 3"
+    },
+    {
+        "id": 4,
+        "date": "04 Apr 2026",
+        "category": "Berita",
+        "title": "Kunjungan lapangan pengembangan hilirisasi komoditas",
+        "content": "Konten berita 4"
+    },
+    {
+        "id": 5,
+        "date": "29 Mar 2026",
+        "category": "Informasi",
+        "title": "Monitoring kebun bibit untuk dukung produktivitas petani",
+        "content": "Konten berita 5"
+    },
+    {
+        "id": 6,
+        "date": "25 Mar 2026",
+        "category": "Berita",
+        "title": "Forum kolaborasi lintas instansi sektor perkebunan",
+        "content": "Konten berita 6"
+    },
+    {
+        "id": 7,
+        "title": "qwsdfvbnmkjuytrewq",
+        "category": "Berita",
+        "date": "16 Apr 2026",
+        "content": "wertyuiuytrewwertyuiuytrew",
+        "image": "berita_7_1776345640.jpeg"
+    }
+]

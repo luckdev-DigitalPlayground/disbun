@@ -1,0 +1,27 @@
+[
+    {
+        "nama": "Test User MySQL",
+        "email": "testmysql@example.com",
+        "no_hp": "08123456789",
+        "kategori": "saran",
+        "subjek": "Uji Coba Layanan MySQL",
+        "pesan": "Ini adalah pesan uji coba pengaduan saat database online.",
+        "id": 1,
+        "status": "selesai",
+        "created_at": "2026-06-20 14:53:38"
+    },
+    {
+        "nama": "Petani Test JSON",
+        "email": "petanijson@example.com",
+        "no_hp": "0811223344",
+        "kategori": "pengaduan",
+        "subjek": "Hama Kelapa Kritis",
+        "pesan": "Ada serangan hama kelapa di wilayah kebun kami.",
+        "id": 2,
+        "status": "selesai",
+        "created_at": "2026-06-20 15:00:04",
+        "balasan": "Terima kasih, tim petugas lapangan akan segera meluncur ke lokasi Anda.",
+        "dibalas_oleh": "Dinas Perkebunan Admin",
+        "dibalas_pada": "2026-06-20 16:51:42"
+    }
+]
